@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "STUDIO X CROSS",
+  name: "ATELIER MERIDIAN",
   tagline: "Spaces That Reflect The Way You Live.",
   subTagline: "Thoughtfully designed interiors. Timeless aesthetics. Spaces created around you.",
   footerTagline: "Thoughtfully designed spaces. Timeless experiences.",
@@ -7,21 +7,21 @@ export const siteConfig = {
     "Every space has a story waiting to unfold. We believe great interior design goes beyond aesthetics — it brings together functionality, individuality and thoughtful detailing to create environments that feel truly personal.",
   
   social: {
-    instagram: "https://www.instagram.com/studio.x.cross/",
-    instagramHandle: "@studio.x.cross",
+    instagram: "https://www.instagram.com/atelier.meridian/",
+    instagramHandle: "@atelier.meridian",
     pinterest: "https://pinterest.com",
     linkedin: "https://linkedin.com",
   },
 
   contact: {
-    // Editable placeholders for Studio X Cross
+    // Editable placeholders for Atelier Meridian
     phone: "+91 98712 34560",
     phoneDisplay: "+91 (0) 98712 34560",
     whatsappNumber: "919871234560",
-    email: "inquire@studioxcross.com",
-    consultationEmail: "projects@studioxcross.com",
+    email: "inquire@ateliermeridian.com",
+    consultationEmail: "projects@ateliermeridian.com",
     address: {
-      line1: "Studio X Cross Atelier",
+      line1: "Atelier Meridian Studio",
       line2: "Design District, South Extension II",
       city: "New Delhi",
       postalCode: "110049",
@@ -52,7 +52,7 @@ export const siteConfig = {
   getWhatsAppLink: (customMessage?: string) => {
     const text = encodeURIComponent(
       customMessage ||
-      "Hello Studio X Cross team, I visited your website and would like to discuss an interior design project for my space."
+      "Hello Atelier Meridian team, I visited your website and would like to discuss an interior design project for my space."
     );
     return `https://wa.me/${siteConfig.contact.whatsappNumber}?text=${text}`;
   }

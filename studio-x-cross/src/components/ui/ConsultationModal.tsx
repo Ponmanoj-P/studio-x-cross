@@ -82,7 +82,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 </p>
                 <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href={siteConfig.getWhatsAppLink(`Hi Studio X Cross, I submitted an initial consultation form for my ${projectType} in ${location}. My name is ${fullName}.`)}
+                    href={siteConfig.getWhatsAppLink(`Hi Atelier Meridian, I submitted an initial consultation form for my ${projectType} in ${location}. My name is ${fullName}.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto px-6 py-3 bg-[#25D366] text-black text-xs tracking-widest uppercase font-medium hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
@@ -104,7 +104,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                   <div className="inline-flex items-center gap-2">
                     <span className="w-6 h-[1px] bg-[#C5A880]" />
                     <span className="text-[10px] tracking-[0.25em] uppercase text-[#C5A880] font-medium">
-                      Studio X Cross Atelier
+                      Atelier Meridian Studio
                     </span>
                   </div>
                   <h3 className="font-serif text-3xl font-normal text-white">
@@ -222,7 +222,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
 
                   <div className="pt-2 text-center">
                     <a
-                      href={siteConfig.getWhatsAppLink("Hello Studio X Cross, I would like to speak directly with your principal designer regarding my new project.")}
+                      href={siteConfig.getWhatsAppLink("Hello Atelier Meridian, I would like to speak directly with your principal designer regarding my new project.")}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-xs text-[#C5A880] hover:underline inline-flex items-center gap-1.5"

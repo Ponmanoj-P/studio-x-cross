@@ -38,7 +38,7 @@ export const StudioIntroSection: React.FC<StudioIntroSectionProps> = ({ onOpenCo
             <div className="relative aspect-[4/5] overflow-hidden bg-[#ECE8DF] shadow-2xl">
               <img
                 src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=85"
-                alt="Studio X Cross architectural interior salon highlighting quiet luxury materials"
+                alt="Atelier Meridian architectural interior salon highlighting quiet luxury materials"
                 className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-1000"
                 loading="lazy"
               />
@@ -81,7 +81,7 @@ export const StudioIntroSection: React.FC<StudioIntroSectionProps> = ({ onOpenCo
             </motion.p>
 
             <motion.p variants={fadeUp} className="text-sm text-[#696660] leading-relaxed font-light">
-              At STUDIO X CROSS, our creative process is deeply collaborative and rooted in architectural rigor. Rather than imposing pre-packaged design trends, we sculpt bespoke spatial narratives where daylight, authentic materials, and quiet luxury form the canvas for modern living.
+              At ATELIER MERIDIAN, our creative process is deeply collaborative and rooted in architectural rigor. Rather than imposing pre-packaged design trends, we sculpt bespoke spatial narratives where daylight, authentic materials, and quiet luxury form the canvas for modern living.
             </motion.p>
 
             {/* Architectural Tenets */}

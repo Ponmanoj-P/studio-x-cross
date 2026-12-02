@@ -20,7 +20,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
           <div className="md:col-span-5 space-y-6">
             <div className="space-y-2">
               <span className="font-serif tracking-[0.25em] text-2xl md:text-3xl font-light uppercase block">
-                STUDIO X CROSS
+                ATELIER MERIDIAN
               </span>
               <p className="text-xs tracking-[0.2em] text-[#C9BEAD] uppercase">
                 Architecture & Interior Environments
@@ -132,7 +132,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#696660]">
           <div>
-            © {new Date().getFullYear()} STUDIO X CROSS. All rights reserved. Architectural concept portfolio.
+            © {new Date().getFullYear()} ATELIER MERIDIAN. All rights reserved. Architectural concept portfolio.
           </div>
 
           <div className="flex items-center gap-6">

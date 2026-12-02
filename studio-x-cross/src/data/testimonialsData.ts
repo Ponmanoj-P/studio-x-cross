@@ -3,7 +3,7 @@ import { Testimonial } from '../types';
 export const testimonialsData: Testimonial[] = [
   {
     id: 'test-1',
-    quote: 'The level of architectural discipline Studio X Cross brought to our apartment in Greater Kailash was extraordinary. The way daylight transitions across the travertine wall in the evening creates a stillness we look forward to every day.',
+    quote: 'The level of architectural discipline Atelier Meridian brought to our apartment in Greater Kailash was extraordinary. The way daylight transitions across the travertine wall in the evening creates a stillness we look forward to every day.',
     clientInitials: 'R. & M. S.',
     residenceType: 'Luxury Duplex Residence (4,200 sq.ft)',
     location: 'Greater Kailash, New Delhi',
@@ -30,4 +30,4 @@ export const testimonialsData: Testimonial[] = [
   }
 ];
 
-export const testimonialDisclaimer = "Note: Client reviews above are sample demonstration excerpts illustrating client collaboration experience with Studio X Cross.";
+export const testimonialDisclaimer = "Note: Client reviews above are sample demonstration excerpts illustrating client collaboration experience with Atelier Meridian.";

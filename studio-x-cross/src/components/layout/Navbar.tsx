@@ -52,21 +52,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
-          {/* Left: STUDIO X CROSS text wordmark */}
+          {/* Left: ATELIER MERIDIAN text wordmark */}
           <a
             href="#home"
             className="group flex items-center gap-3 tracking-[0.25em] text-sm md:text-base font-medium uppercase transition-colors"
           >
             <span className="font-serif tracking-widest text-lg md:text-xl font-normal">
-              STUDIO
+              ATELIER
             </span>
-            <span className="inline-block w-2.5 h-[1px] bg-current opacity-60 group-hover:w-4 transition-all" />
+            <span className="inline-block w-3 h-[1px] bg-current opacity-60 group-hover:w-5 transition-all" />
             <span className="font-serif tracking-widest text-lg md:text-xl font-normal">
-              X
-            </span>
-            <span className="inline-block w-2.5 h-[1px] bg-current opacity-60 group-hover:w-4 transition-all" />
-            <span className="font-serif tracking-widest text-lg md:text-xl font-normal">
-              CROSS
+              MERIDIAN
             </span>
           </a>
 

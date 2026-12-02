@@ -175,7 +175,7 @@ export const projectsData: Project[] = [
   {
     id: 'proj-5',
     slug: 'the-linear-design-atelier',
-    title: 'The Cross Atelier & Executive Suite',
+    title: 'The Meridian Atelier & Executive Suite',
     category: 'Commercial Spaces',
     location: 'Indiranagar, Bengaluru',
     year: '2025',
@@ -251,5 +251,5 @@ export const projectsData: Project[] = [
 
 export const samplePortfolioNotice = {
   label: "DEMONSTRATION PORTFOLIO NOTE",
-  text: "These curated sample projects showcase the architectural precision, bespoke material palettes, and spatial sophistication delivered by STUDIO X CROSS. Project descriptions, dimensions, and specifications are illustrative demonstration records."
+  text: "These curated sample projects showcase the architectural precision, bespoke material palettes, and spatial sophistication delivered by ATELIER MERIDIAN. Project descriptions, dimensions, and specifications are illustrative demonstration records."
 };

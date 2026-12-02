@@ -66,7 +66,7 @@ export const ContactSection: React.FC = () => {
     });
   };
 
-  const whatsAppDirectMessage = `Hello Studio X Cross, I would like to schedule an interior design consultation for my ${formData.projectType || 'space'} in ${formData.location || 'India'}.`;
+  const whatsAppDirectMessage = `Hello Atelier Meridian, I would like to schedule an interior design consultation for my ${formData.projectType || 'space'} in ${formData.location || 'India'}.`;
 
   return (
     <section id="contact" className="relative py-24 md:py-36 bg-[#141413] text-[#FAF8F5] overflow-hidden">
@@ -74,7 +74,7 @@ export const ContactSection: React.FC = () => {
       <div className="absolute inset-0 z-0 opacity-20">
         <img
           src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2400&q=90"
-          alt="Studio X Cross architectural atmosphere"
+          alt="Atelier Meridian architectural atmosphere"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-[#141413]/80" />
@@ -153,13 +153,13 @@ export const ContactSection: React.FC = () => {
                       Consultation Request Received
                     </h3>
                     <p className="text-sm text-[#DFD8CC] max-w-md mx-auto font-light leading-relaxed">
-                      Thank you, <span className="text-white font-medium">{formData.fullName}</span>. An architectural design partner from STUDIO X CROSS will review your requirements for <span className="text-white font-medium">{formData.location}</span> and reach out within 24 business hours.
+                      Thank you, <span className="text-white font-medium">{formData.fullName}</span>. An architectural design partner from ATELIER MERIDIAN will review your requirements for <span className="text-white font-medium">{formData.location}</span> and reach out within 24 business hours.
                     </p>
                   </div>
 
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                     <a
-                      href={siteConfig.getWhatsAppLink(`Hi Studio X Cross, I just submitted an inquiry for ${formData.projectType} in ${formData.location}. My name is ${formData.fullName}.`)}
+                      href={siteConfig.getWhatsAppLink(`Hi Atelier Meridian, I just submitted an inquiry for ${formData.projectType} in ${formData.location}. My name is ${formData.fullName}.`)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="px-6 py-3 bg-[#25D366] text-black text-xs tracking-widest uppercase font-medium hover:opacity-90 transition-opacity flex items-center gap-2"

@@ -91,7 +91,7 @@ export const MaterialExplorer: React.FC = () => {
             The Atelier Finish Palette
           </h2>
           <p className="text-sm md:text-base text-[#C9BEAD] font-light leading-relaxed">
-            We reject synthetic imitations. Every Studio X Cross project is grounded in genuine stones, authentic woods, and natural metals curated to mature gracefully over decades.
+            We reject synthetic imitations. Every Atelier Meridian project is grounded in genuine stones, authentic woods, and natural metals curated to mature gracefully over decades.
           </p>
         </motion.div>
 
